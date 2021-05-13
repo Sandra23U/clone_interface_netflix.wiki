@@ -85,17 +85,15 @@
             </div>
         </div>        
     </div>
-![](https://www.netflix.com/br/browse/genre/839338)
+
     <!-- linkando os arquivos Owl Carousel 2 js -->
     <script src="/src/scripts/carousel-owl/jquery.min.js"></script>
     <script src="/src/scripts/carousel-owl/owl.carousel.min.js"></script>
     <script src="/src/scripts/carousel-owl/setup.js"></script>
 
     <footer class="baseboard">
-        <p>Clone da Interface da Netflix desenvolvido junto a <a target="_blank" href="https://digitalinnovation.one/" rel="noopener noreferrer">Digital Innovation One</a></p>        
-        <p>Repositório <a target="_blank" href="https://github.com/Pleiterson/clone-interface-netflix-html-css-js" rel="noopener noreferrer"> GitHub </a>deste projeto</p><br>
-        <p>Desenvolvido por <a target="_blank" href="https://pleiterson.vercel.app/" rel="noopener noreferrer">Pleiterson Amorim</a></p>
-    </footer>
+        <p>Clone da Interface da Netflix desenvolvido junto a <a target="_blank" href="https://digitalinnovation.one/" rel="noopener noreferrer">Digital Innovation One</a></p
+           
+     </footer>
 </body>
 </html>
-__
